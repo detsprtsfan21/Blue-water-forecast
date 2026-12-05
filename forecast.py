@@ -76,6 +76,8 @@ def check_lake_huron_fetch(wind_deg: float | None) -> dict:
 
 
 def main() -> None:
+    project_dir = Path(__file__).resolve().parent
+
     alerts = []
     try:
         data = fetch_json(f"https://api.weather.gov/alerts/active?point={LAT},{LON}")
@@ -143,8 +145,9 @@ def main() -> None:
         "days": days,
     }
 
-    Path("docs").mkdir(exist_ok=True)
-    Path("docs/forecast.json").write_text(json.dumps(out, indent=2), encoding="utf-8")
+    docs_dir = project_dir / "docs"
+    docs_dir.mkdir(exist_ok=True)
+    (docs_dir / "forecast.json").write_text(json.dumps(out, indent=2), encoding="utf-8")
 
 
 if __name__ == "__main__":
