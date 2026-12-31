@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-12-30 20:22 UTC",
+  "generated_utc": "2026-12-31 08:18 UTC",
   "location": "48049 \u2014 Ruby / North Street, St. Clair County, MI",
   "confidence": {
-    "days_1_3": "High",
-    "days_4_10": "Medium"
+    "days_1_3": "Medium",
+    "days_4_10": "Low"
   },
   "alerts": [],
   "radars": [
@@ -26,90 +26,90 @@
   ],
   "lake_huron_fetch": {
     "active": false,
-    "wind_deg": 328,
-    "note": "Wind 328\u00b0 is outside the 330\u00b0\u2013070\u00b0 Lake Huron fetch corridor."
+    "wind_deg": 227,
+    "note": "Wind 227\u00b0 is outside the 330\u00b0\u2013070\u00b0 Lake Huron fetch corridor."
   },
-  "today_max_wind_mph": 7.6,
+  "today_max_wind_mph": 10.3,
   "days": [
     {
-      "date": "2026-12-30",
-      "gfs_high": 41.1,
-      "ecmwf_high": 40.8,
-      "gem_high": 41.8,
-      "low_f": 29.1,
-      "spread_f": 1.0
-    },
-    {
       "date": "2026-12-31",
-      "gfs_high": 37.7,
-      "ecmwf_high": 39.6,
+      "gfs_high": 36.6,
+      "ecmwf_high": 40.1,
       "gem_high": 40.1,
-      "low_f": 28.3,
-      "spread_f": 2.4
+      "low_f": 19.9,
+      "spread_f": 3.5
     },
     {
       "date": "2027-01-01",
-      "gfs_high": 41.7,
-      "ecmwf_high": 39.7,
-      "gem_high": 40.5,
-      "low_f": 32.1,
-      "spread_f": 2.0
+      "gfs_high": 34.1,
+      "ecmwf_high": 39.3,
+      "gem_high": 35.7,
+      "low_f": 30.4,
+      "spread_f": 5.2
     },
     {
       "date": "2027-01-02",
-      "gfs_high": 38.7,
+      "gfs_high": 38.1,
       "ecmwf_high": 36.6,
-      "gem_high": 36.4,
-      "low_f": 30.5,
-      "spread_f": 2.3
+      "gem_high": 36.0,
+      "low_f": 30.2,
+      "spread_f": 2.1
     },
     {
       "date": "2027-01-03",
-      "gfs_high": 38.5,
-      "ecmwf_high": 37.5,
-      "gem_high": 32.8,
-      "low_f": 27.9,
-      "spread_f": 5.7
+      "gfs_high": 39.3,
+      "ecmwf_high": 38.2,
+      "gem_high": 36.5,
+      "low_f": 27.6,
+      "spread_f": 2.8
     },
     {
       "date": "2027-01-04",
-      "gfs_high": 39.5,
-      "ecmwf_high": 42.5,
-      "gem_high": 41.4,
-      "low_f": 27.7,
-      "spread_f": 3.0
-    },
-    {
-      "date": "2027-01-05",
-      "gfs_high": 41.5,
-      "ecmwf_high": 44.9,
-      "gem_high": 43.7,
-      "low_f": 29.3,
-      "spread_f": 3.4
-    },
-    {
-      "date": "2027-01-06",
-      "gfs_high": 47.1,
-      "ecmwf_high": 46.2,
-      "gem_high": 44.8,
-      "low_f": 39.5,
+      "gfs_high": 44.2,
+      "ecmwf_high": 43.0,
+      "gem_high": 41.9,
+      "low_f": 29.4,
       "spread_f": 2.3
     },
     {
+      "date": "2027-01-05",
+      "gfs_high": 41.0,
+      "ecmwf_high": 48.1,
+      "gem_high": 43.5,
+      "low_f": 39.2,
+      "spread_f": 7.1
+    },
+    {
+      "date": "2027-01-06",
+      "gfs_high": 44.0,
+      "ecmwf_high": 46.0,
+      "gem_high": 42.2,
+      "low_f": 41.0,
+      "spread_f": 3.8
+    },
+    {
       "date": "2027-01-07",
-      "gfs_high": 43.4,
-      "ecmwf_high": 46.5,
-      "gem_high": 46.1,
-      "low_f": 39.3,
-      "spread_f": 3.1
+      "gfs_high": 49.7,
+      "ecmwf_high": 42.0,
+      "gem_high": 37.4,
+      "low_f": 42.5,
+      "spread_f": 12.3
     },
     {
       "date": "2027-01-08",
-      "gfs_high": 47.6,
-      "ecmwf_high": 39.2,
-      "gem_high": 50.4,
-      "low_f": 37.3,
-      "spread_f": 11.2
+      "gfs_high": 51.2,
+      "ecmwf_high": 41.0,
+      "gem_high": 38.2,
+      "low_f": 37.4,
+      "spread_f": 13.0
+    },
+    {
+      "date": "2027-01-09",
+      "gfs_high": 40.5,
+      "ecmwf_high": 44.6,
+      "gem_high": null,
+      "low_f": 35.2,
+      "spread_f": 4.1
     }
   ]
 }
